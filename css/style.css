@@ -106,13 +106,16 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: 1.5rem;
-  padding: 1.1rem var(--recuo);
+  padding: .55rem var(--recuo);
 }
 
+/* A altura da barra vem do logo, que e alto e estreito. Por isso ele e
+   medido pela altura, nao pela largura: assim o cabecalho fica na mesma
+   faixa dos icones de 40px e nao cresce junto com a tela. */
 .marca{ justify-self: start; display: block; }
 .marca__simbolo{
-  width: clamp(112px, 9vw, 148px);
-  height: auto;
+  width: auto;
+  height: clamp(34px, 3.4vw, 46px);
 }
 
 .navegacao__lista{
@@ -155,7 +158,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   position: relative;
   display: grid;
   place-items: center;
-  width: 44px; height: 44px;
+  width: 40px; height: 40px;
   border-radius: 50%;
   color: var(--tinta);
   transition: background .25s var(--curva), color .25s var(--curva);
@@ -177,6 +180,9 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   color: var(--papel);
   font-family: var(--sans); font-size: .68rem; line-height: 1;
 }
+/* O display: grid acima ganha do atributo hidden, entao a sacola
+   vazia mostrava um zero. */
+.acoes__contador[hidden]{ display: none; }
 .acoes__menu{ display: none; }
 
 /* ---------- Hero ---------- */
@@ -706,7 +712,7 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
 /* Coluna de filtros. Acompanha a rolagem em telas altas. */
 .painel{
   position: sticky;
-  top: 6.5rem;
+  top: 5.25rem;
   align-self: start;
 }
 .painel__titulo{
@@ -1425,87 +1431,95 @@ button{ font: inherit; color: inherit; background: none; border: 0; cursor: poin
   .inicial .navegacao{ background: var(--verde); }
 }
 
-/* ---------- Navegacao entre marcas ---------- */
+/* ---------- Troca de marca ---------- */
 
-/* Fecha a pagina de marca com as outras duas linhas da loja. O logo diz
-   para onde o link leva; a seta e so um fio fino que anda no hover. */
-.marcas-proximas{
-  padding: 0 var(--recuo) clamp(3.5rem, 7vw, 7rem);
+/* Fica na mesma linha das migalhas, no topo da pagina: quem chega numa
+   marca ve na hora que existem outras duas. O logo diz para onde vai; a
+   seta e so um fio curto que anda no hover. */
+.marca-topo__barra{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(1rem, 3vw, 2.5rem);
+  margin-bottom: clamp(1.75rem, 3.6vw, 3rem);
 }
-.marcas-proximas__lista{
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  border-top: 1px solid var(--linha);
+.marca-topo__barra .migalhas{ margin: 0; }
+
+.troca{
+  display: flex;
+  align-items: center;
+  gap: clamp(.9rem, 2.2vw, 1.75rem);
+  min-width: 0;
 }
-.proxima{
-  display: grid;
-  grid-template-rows: auto 1fr auto;
-  gap: clamp(1.1rem, 2.4vw, 1.85rem);
-  min-height: clamp(180px, 19vw, 230px);
-  padding: clamp(1.75rem, 3.4vw, 2.75rem) clamp(1.25rem, 3vw, 2.5rem);
-  border-left: 1px solid var(--linha);
-  color: var(--tinta);
-  transition: color .3s var(--curva);
-}
-.marcas-proximas__lista li:first-child .proxima{ border-left: 0; padding-left: 0; }
-.marcas-proximas__lista li:last-child .proxima{ padding-right: 0; }
-.proxima__rotulo{
+.troca__rotulo{
+  flex: none;
   font-size: .72rem;
   font-weight: 500;
-  letter-spacing: .16em;
+  letter-spacing: .14em;
   text-transform: uppercase;
   color: var(--tinta-suave);
 }
-.proxima__logo{
-  align-self: center;
-  justify-self: start;
-  opacity: .82;
-  transition: opacity .3s var(--curva), transform .45s var(--curva);
-}
-.proxima__logo--bold{ width: clamp(94px, 9.4vw, 130px); height: auto; }
-.proxima__logo--peanut{ width: clamp(110px, 11vw, 150px); height: auto; }
-.proxima__logo--max{ width: auto; height: clamp(48px, 4.6vw, 66px); }
-.proxima__acao{
+.troca__lista{
   display: flex;
   align-items: center;
-  gap: clamp(.9rem, 1.8vw, 1.4rem);
-  font-size: .9rem;
-  font-weight: 500;
-  color: var(--tinta-media);
-  transition: color .3s var(--curva);
+  gap: .6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  min-width: 0;
 }
-.proxima__seta{
-  width: clamp(46px, 5vw, 70px);
-  height: 16px;
+.troca__link{
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  padding: .4rem 1rem;
+  border: 1px solid var(--linha);
+  border-radius: 999px;
+  color: var(--tinta-media);
+  transition: border-color .3s var(--curva), color .3s var(--curva);
+}
+.troca__logo{
+  width: auto;
+  flex: none;
+  opacity: .78;
+  transition: opacity .3s var(--curva);
+}
+.troca__logo--bold{ height: 22px; }
+.troca__logo--peanut{ height: 27px; }
+.troca__logo--max{ height: 30px; }
+.troca__seta{
+  width: 30px; height: 10px;
   flex: none;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.1;
   stroke-linecap: round;
   stroke-linejoin: round;
-  transition: transform .45s var(--curva);
+  transition: transform .4s var(--curva);
 }
-.proxima:hover{ color: var(--verde); }
-.proxima:hover .proxima__acao{ color: var(--verde); }
-.proxima:hover .proxima__logo{ opacity: 1; transform: translateY(-2px); }
-.proxima:hover .proxima__seta{ transform: translateX(8px); }
-.proxima:focus-visible{ outline: 2px solid var(--verde); outline-offset: 4px; }
+.troca__link:hover{ border-color: var(--verde-claro); color: var(--verde); }
+.troca__link:hover .troca__logo{ opacity: 1; }
+.troca__link:hover .troca__seta{ transform: translateX(5px); }
+.troca__link:focus-visible{ outline: 2px solid var(--verde); outline-offset: 3px; }
 
-@media (max-width: 640px){
-  .marcas-proximas__lista{ grid-template-columns: minmax(0, 1fr); }
-  .proxima,
-  .marcas-proximas__lista li:first-child .proxima{
-    min-height: 0;
-    border-left: 0;
-    padding-inline: 0;
+@media (max-width: 860px){
+  .marca-topo__barra{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
   }
-  .marcas-proximas__lista li + li .proxima{ border-top: 1px solid var(--linha); }
+  /* Numa tela estreita as duas marcas rolam de lado em vez de quebrar
+     a linha e empurrar o logo da marca atual para baixo. */
+  .troca{
+    width: 100%;
+    overflow-x: auto;
+    padding-bottom: .25rem;
+    scrollbar-width: none;
+  }
+  .troca::-webkit-scrollbar{ display: none; }
+  .troca__rotulo{ display: none; }
 }
 
 @media (prefers-reduced-motion: reduce){
-  .proxima:hover .proxima__seta,
-  .proxima:hover .proxima__logo{ transform: none; }
+  .troca__link:hover .troca__seta{ transform: none; }
 }

@@ -53,9 +53,29 @@
   <h1 class="oculto">Max Titanium na Soul Produtos Naturais</h1>
 
   <section class="marca-topo">
-    <nav class="migalhas" aria-label="Você está em">
-      <a href="index.html">Início</a><span aria-hidden="true">/</span>Max Titanium
-    </nav>
+    <div class="marca-topo__barra">
+      <nav class="migalhas" aria-label="Você está em">
+        <a href="index.html">Início</a><span aria-hidden="true">/</span>Max Titanium
+      </nav>
+
+      <nav class="troca" aria-label="Outras marcas na loja">
+        <span class="troca__rotulo">Também na loja</span>
+        <ul class="troca__lista">
+          <li>
+            <a class="troca__link" href="bold.html" aria-label="Ver a linha Bold">
+              <img class="troca__logo troca__logo--bold" src="img/marcas/bold.svg" alt="Bold" width="400" height="156">
+              <svg class="troca__seta" viewBox="0 0 34 10" aria-hidden="true"><path d="M0 5h29"/><path d="m25 1.5 3.5 3.5-3.5 3.5"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="troca__link" href="drpeanut.html" aria-label="Ver a linha Dr. Peanut">
+              <img class="troca__logo troca__logo--peanut" src="img/marcas/drpeanut.svg" alt="Dr. Peanut" width="1778" height="737">
+              <svg class="troca__seta" viewBox="0 0 34 10" aria-hidden="true"><path d="M0 5h29"/><path d="m25 1.5 3.5 3.5-3.5 3.5"/></svg>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
     <img class="marca-topo__logo marca-topo__logo--max" src="img/marcas/maxtitanium.svg" alt="Max Titanium" width="132" height="148">
     <img class="marca-topo__divisor" src="img/marcas/divisor.png" alt="" width="600" height="35">
   </section>
@@ -70,31 +90,6 @@
     <div class="vitrine" data-vitrine data-marca="Max Titanium"></div>
   </section>
 
-  <!-- Saida da pagina de marca: leva para as outras duas linhas da loja. -->
-  <nav class="marcas-proximas" aria-label="Outras marcas na loja">
-    <ul class="marcas-proximas__lista">
-      <li>
-        <a class="proxima" href="bold.html">
-          <span class="proxima__rotulo">Próxima marca</span>
-          <img class="proxima__logo proxima__logo--bold" src="img/marcas/bold.svg" alt="Bold" width="400" height="156" loading="lazy">
-          <span class="proxima__acao">
-            Ver a linha Bold
-            <svg class="proxima__seta" viewBox="0 0 70 16" aria-hidden="true"><path d="M0 8h62"/><path d="m56 2.5 6 5.5-6 5.5"/></svg>
-          </span>
-        </a>
-      </li>
-      <li>
-        <a class="proxima" href="drpeanut.html">
-          <span class="proxima__rotulo">Também na loja</span>
-          <img class="proxima__logo proxima__logo--peanut" src="img/marcas/drpeanut.svg" alt="Dr. Peanut" width="1778" height="737" loading="lazy">
-          <span class="proxima__acao">
-            Ver as pastas Dr. Peanut
-            <svg class="proxima__seta" viewBox="0 0 70 16" aria-hidden="true"><path d="M0 8h62"/><path d="m56 2.5 6 5.5-6 5.5"/></svg>
-          </span>
-        </a>
-      </li>
-    </ul>
-  </nav>
 </main>
 <footer class="rodape">
   <svg class="rodape__folha" viewBox="0 0 200 200" aria-hidden="true">
