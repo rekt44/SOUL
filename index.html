@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soul Produtos Naturais | Presidente Prudente</title>
+<meta name="description" content="Suplementos e produtos naturais selecionados para todos os momentos da sua rotina. Atendimento por WhatsApp em Presidente Prudente.">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="inicial">
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="cabecalho" id="cabecalho">
+  <div class="cabecalho__interno">
+
+    <a class="marca" href="/" aria-label="Soul Produtos Naturais, página inicial">
+      <img class="marca__simbolo" src="img/logo.svg" alt="" width="450" height="309">
+    </a>
+
+    <nav class="navegacao" id="navegacao" aria-label="Navegação principal">
+      <ul class="navegacao__lista">
+        <li><a class="navegacao__item is-ativo" href="#inicio">Início</a></li>
+        <li><a class="navegacao__item" href="#suplementos">Suplementos</a></li>
+        <li><a class="navegacao__item" href="#naturais">Naturais</a></li>
+        <li><a class="navegacao__item" href="#sobre">Sobre nós</a></li>
+        <li><a class="navegacao__item" href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+
+    <div class="acoes">
+      <a class="acoes__icone" href="https://www.instagram.com/soulprodutosnaturaispp/" target="_blank" rel="noopener" aria-label="Instagram da Soul">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.2" cy="6.8" r="1.05" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <button class="acoes__icone acoes__sacola" type="button" id="abrirCarrinho" aria-label="Abrir sacola">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.6 7.8h14.8l-1.2 12.1a1.6 1.6 0 0 1-1.6 1.4H7.4a1.6 1.6 0 0 1-1.6-1.4Z"/><path d="M8.6 10.2V6.9a3.4 3.4 0 0 1 6.8 0v3.3"/></svg>
+        <span class="acoes__contador" id="contadorSacola" hidden>0</span>
+      </button>
+      <button class="acoes__icone acoes__menu" type="button" id="abrirMenu" aria-label="Abrir menu" aria-expanded="false" aria-controls="navegacao">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16"/><path d="M4 16h16"/></svg>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="hero" id="inicio">
+    <video class="hero__fundo" data-fundo src="video/hero.mp4" poster="img/hero-fundo.jpg" autoplay muted loop playsinline preload="auto" width="1280" height="720" aria-hidden="true"></video>
+
+    <div class="hero__frente">
+      <h1 class="hero__titulo">
+        <img class="hero__logo" src="img/logo.svg" alt="Soul Produtos Naturais" width="450" height="309" fetchpriority="high">
+      </h1>
+
+      <p class="hero__botoes">
+        <a class="hero__link" href="bold.html">
+          <span>Ver a loja</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="m13.4 6.4 5.6 5.6-5.6 5.6"/></svg>
+        </a>
+        <a class="hero__link" href="https://api.whatsapp.com/send?phone=5518998215912&amp;text=Oi%20Soul%20Produtos%20Naturais" target="_blank" rel="noopener">
+          <svg class="hero__zap" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.297-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.481-8.413"/></svg>
+          WhatsApp
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <section class="atributos" aria-label="O que orienta a seleção da Soul">
+    <ul class="atributos__lista">
+      <li class="atributo">
+        <svg class="atributo__icone" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27c0-10.5 6.8-16.8 20-18.4C23.5 19 17 25 5 27Z"/><path d="M5 27c5-5.5 10.5-9.2 16.5-11"/></svg>
+        <p>Ingredientes<br>de origem natural</p>
+      </li>
+      <li class="atributo">
+        <svg class="atributo__icone" viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6"/><path d="M14.5 4v8.2L7.6 24.3A2.4 2.4 0 0 0 9.7 28h12.6a2.4 2.4 0 0 0 2.1-3.7L17.5 12.2V4"/><path d="M10.8 20.5h10.4"/></svg>
+        <p>Fórmulas eficazes<br>e seguras</p>
+      </li>
+      <li class="atributo">
+        <svg class="atributo__icone" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28V14"/><path d="M16 16c0-5 3.4-8 10-8.6-.6 5.6-4.4 8.6-10 8.6Z"/><path d="M16 21c-5 0-8.4-2.6-9-7.6 6 .6 9 3.2 9 7.6Z"/></svg>
+        <p>Para todas as fases<br>da sua vida</p>
+      </li>
+      <li class="atributo">
+        <svg class="atributo__icone" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27C7.5 21.4 4 17.4 4 13.1A6.1 6.1 0 0 1 16 10.6 6.1 6.1 0 0 1 28 13.1c0 4.3-3.5 8.3-12 13.9Z"/></svg>
+        <p>Cuidado que você sente,<br>resultado que você vê.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="categorias" aria-label="Categorias da loja">
+    <ul class="categorias__lista">
+
+      <li>
+        <a class="categoria" href="bold.html">
+          <img class="categoria__foto" src="img/marcas/cat-suplementos.jpg" alt="Whey Max Titanium, whey Bold e creatina Dux lado a lado" width="800" height="560" loading="lazy">
+          <span class="categoria__rotulo">
+            <span class="categoria__linha">Suplementos</span>
+            <strong class="categoria__forte">de alta qualidade</strong>
+          </span>
+          <svg class="categoria__seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="m13.4 6.4 5.6 5.6-5.6 5.6"/></svg>
+        </a>
+      </li>
+
+      <li>
+        <a class="categoria" href="#naturais">
+          <img class="categoria__foto" src="img/marcas/cat-naturais.jpg" alt="Potes de morango liofilizado e de castanha de caju caramelizada da linha Soul" width="800" height="560" loading="lazy">
+          <span class="categoria__rotulo">
+            <span class="categoria__linha">Naturais para</span>
+            <strong class="categoria__forte">sua rotina</strong>
+          </span>
+          <svg class="categoria__seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="m13.4 6.4 5.6 5.6-5.6 5.6"/></svg>
+        </a>
+      </li>
+
+      <li>
+        <a class="categoria" href="bold.html">
+          <img class="categoria__foto" src="img/marcas/cat-selecionados.jpg" alt="Pasta de amendoim Dr. Peanut sabor brownie, caixa de barras Nutrata e castanhas-do-pará" width="800" height="560" loading="lazy">
+          <span class="categoria__rotulo">
+            <span class="categoria__linha">Produtos</span>
+            <strong class="categoria__forte">selecionados</strong>
+          </span>
+          <svg class="categoria__seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="m13.4 6.4 5.6 5.6-5.6 5.6"/></svg>
+        </a>
+      </li>
+
+    </ul>
+  </section>
+
+  <!-- Linha propria da Soul. Cada sabor tem uma cena pronta em
+       img/naturais/cena-<slug>.jpg; trocar o sabor troca a foto. -->
+  <section class="naturais" id="naturais" aria-labelledby="naturaisTitulo">
+    <div class="naturais__palco">
+      <img class="naturais__cena" data-cena
+           src="img/naturais/cena-morango-liofilizado.jpg"
+           alt="Pote de morango liofilizado com chocolate branco zero açúcar"
+           width="1500" height="844" loading="lazy" decoding="async">
+
+      <div class="naturais__texto">
+        <img class="naturais__marca" src="img/logo.svg" alt="Soul Produtos Naturais" width="450" height="309" loading="lazy">
+        <span class="naturais__fio" aria-hidden="true"></span>
+        <h2 class="naturais__titulo" id="naturaisTitulo">Produtos naturais</h2>
+        <p class="naturais__frase">Uma seleção que surpreende em cada pote.</p>
+        <p class="naturais__dica">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11V6.5a1.5 1.5 0 0 1 3 0V11"/><path d="M12 11V5.5a1.5 1.5 0 0 1 3 0V11"/><path d="M15 11V7.5a1.5 1.5 0 0 1 3 0V15a5 5 0 0 1-5 5h-1.6a5 5 0 0 1-3.9-1.9L6 15.5a1.6 1.6 0 0 1 2.4-2L9 14"/></svg>
+          Escolha o sabor abaixo
+        </p>
+      </div>
+
+      <ul class="naturais__atalhos">
+        <li><button class="atalho" type="button" data-ir="morango-liofilizado"><img src="img/naturais/btn-drageados.png" alt="Drageados zero açúcar" width="480" height="160" loading="lazy"></button></li>
+        <li><button class="atalho" type="button" data-ir="caju-salgada"><img src="img/naturais/btn-castanhas.png" alt="Castanhas" width="480" height="160" loading="lazy"></button></li>
+        <li><button class="atalho" type="button" data-ir="amendoa-salgada"><img src="img/naturais/btn-amendoas.png" alt="Amêndoas" width="480" height="160" loading="lazy"></button></li>
+        <li><button class="atalho" type="button" data-ir="biscoito-de-arroz"><img src="img/naturais/btn-biscoito.png" alt="Biscoito de arroz" width="480" height="160" loading="lazy"></button></li>
+        <li><button class="atalho" type="button" data-ir="morango-trufado"><img src="img/naturais/btn-frutas.png" alt="Frutas cobertas" width="480" height="160" loading="lazy"></button></li>
+        <li><a class="atalho" href="https://api.whatsapp.com/send?phone=5518998215912&amp;text=Oi%20Soul%2C%20quero%20ver%20a%20linha%20de%20produtos%20naturais%20completa." target="_blank" rel="noopener"><img src="img/naturais/btn-mais.png" alt="Ver muito mais pelo WhatsApp" width="480" height="160" loading="lazy"></a></li>
+      </ul>
+
+      <ul class="regua" data-regua>
+        <li><button class="regua__item is-ativo" type="button" aria-pressed="true" data-sabor="morango-liofilizado" data-alt="Pote de morango liofilizado com chocolate branco zero açúcar">Morango liof. choc zero</button></li>
+        <li><button class="regua__item" type="button" aria-pressed="false" data-sabor="amendoa-salgada" data-alt="Pote de amêndoa salgada">Amêndoa salgada</button></li>
+        <li><button class="regua__item" type="button" aria-pressed="false" data-sabor="cereja-marrasquino" data-alt="Pote de cereja marrasquino zero açúcar">Cereja marrasquino zero</button></li>
+        <li><button class="regua__item" type="button" aria-pressed="false" data-sabor="biscoito-de-arroz" data-alt="Pote de biscoito de arroz">Biscoito de arroz</button></li>
+        <li><button class="regua__item" type="button" aria-pressed="false" data-sabor="drageado-cappuccino" data-alt="Pote de drageado de cappuccino">Drageado cappuccino</button></li>
+        <li><button class="regua__item" type="button" aria-pressed="false" data-sabor="caju-salgada" data-alt="Pote de castanha de caju salgada">Castanha de caju salgada</button></li>
+        <li><button class="regua__item" type="button" aria-pressed="false" data-sabor="morango-trufado" data-alt="Pote de morango nevado trufado">Morango nevado trufado</button></li>
+        <li><button class="regua__item" type="button" aria-pressed="false" data-sabor="caju-sem-sal" data-alt="Pote de castanha de caju sem sal">Castanha de caju sem sal</button></li>
+        <li><button class="regua__item" type="button" aria-pressed="false" data-sabor="caju-caramelizada" data-alt="Pote de castanha de caju caramelizada">Castanha de caju caramelizada</button></li>
+        <li><button class="regua__item" type="button" aria-pressed="false" data-sabor="castanha-do-para" data-alt="Pote de castanha-do-pará inteira ou quebrada">Castanha-do-pará</button></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="colab" aria-label="Marcas que a Soul revende">
+    <a class="colab__cartao" href="bold.html">
+      <div class="colab__texto">
+        <span class="colab__lockup">
+          <img class="colab__bold" src="img/marcas/bold.svg" alt="Bold" width="400" height="156">
+        </span>
+
+        <img class="colab__divisor" src="img/marcas/divisor.png" alt="" width="600" height="35" loading="lazy">
+
+        <span class="colab__acao">
+          Ver a linha Bold
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="m13.4 6.4 5.6 5.6-5.6 5.6"/></svg>
+        </span>
+      </div>
+
+      <img class="colab__cena" src="img/marcas/cena-bold.jpg" alt="" width="1200" height="583" loading="lazy">
+    </a>
+
+    <a class="colab__cartao" href="drpeanut.html">
+      <div class="colab__texto">
+        <span class="colab__lockup">
+          <img class="colab__peanut" src="img/marcas/drpeanut.svg" alt="Dr. Peanut" width="1778" height="737">
+        </span>
+
+        <img class="colab__divisor" src="img/marcas/divisor.png" alt="" width="600" height="35" loading="lazy">
+
+        <span class="colab__acao">
+          Ver as pastas Dr. Peanut
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="m13.4 6.4 5.6 5.6-5.6 5.6"/></svg>
+        </span>
+      </div>
+
+      <img class="colab__cena" src="img/marcas/cena-drpeanut.jpg" alt="" width="1200" height="583" loading="lazy">
+    </a>
+
+    <a class="colab__cartao" href="maxtitanium.html">
+      <div class="colab__texto">
+        <span class="colab__lockup">
+          <img class="colab__max" src="img/marcas/maxtitanium.svg" alt="Max Titanium" width="132" height="148">
+        </span>
+
+        <img class="colab__divisor" src="img/marcas/divisor.png" alt="" width="600" height="35" loading="lazy">
+
+        <span class="colab__acao">
+          Ver a linha Max Titanium
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15"/><path d="m13.4 6.4 5.6 5.6-5.6 5.6"/></svg>
+        </span>
+      </div>
+
+      <img class="colab__cena" src="img/marcas/cena-maxtitanium.jpg" alt="" width="1200" height="583" loading="lazy">
+    </a>
+  </section>
+
+
+  <!-- Reels da loja, hospedados aqui mesmo. Trocar um video e trocar o
+       arquivo em video/reel-N.mp4 junto com a capa reel-N.jpg. -->
+  <section class="social" id="instagram" aria-labelledby="socialTitulo">
+    <header class="social__topo">
+      <h2 class="social__titulo" id="socialTitulo">
+        <span>Segue a</span>
+        <img class="social__marca" src="img/logo.svg" alt="Soul Produtos Naturais" width="450" height="309">
+      </h2>
+    </header>
+
+    <div class="social__esteira">
+      <ul class="social__trilho" data-trilho>
+        <li class="reel"><video class="reel__video" data-reel data-src="video/reel-1.mp4" poster="video/reel-1.jpg" muted loop playsinline preload="none" width="480" height="854" aria-label="Drageados zero açúcar e morango nevado trufado no balcão da loja"></video></li>
+        <li class="reel"><video class="reel__video" data-reel data-src="video/reel-2.mp4" poster="video/reel-2.jpg" muted loop playsinline preload="none" width="480" height="854" aria-label="Atendente da Soul entre as prateleiras de granel"></video></li>
+        <li class="reel"><video class="reel__video" data-reel data-src="video/reel-3.mp4" poster="video/reel-3.jpg" muted loop playsinline preload="none" width="480" height="854" aria-label="Mesa de produtos de festa junina montada na loja"></video></li>
+        <li class="reel"><video class="reel__video" data-reel data-src="video/reel-4.mp4" poster="video/reel-4.jpg" muted loop playsinline preload="none" width="480" height="854" aria-label="Atendimento no balcão da Soul"></video></li>
+        <li class="reel"><video class="reel__video" data-reel data-src="video/reel-5.mp4" poster="video/reel-5.jpg" muted loop playsinline preload="none" width="480" height="854" aria-label="Conversa sobre creatina na frente das prateleiras de suplemento"></video></li>
+      </ul>
+
+    </div>
+
+    <p class="social__acao">
+      <a class="hero__link insta" href="https://www.instagram.com/soulprodutosnaturaispp/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.2" cy="6.8" r="1.05" fill="currentColor" stroke="none"/></svg>
+        Seguir no Instagram
+      </a>
+    </p>
+  </section>
+
+</main>
+<footer class="rodape">
+  <svg class="rodape__folha" viewBox="0 0 200 200" aria-hidden="true">
+    <path d="M18 182C18 96 74 44 182 30 168 118 110 166 18 182Z"/>
+    <path d="M18 182C58 134 104 102 156 84"/>
+    <path d="M92 108C92 74 78 52 46 40"/>
+  </svg>
+
+  <div class="rodape__topo">
+
+    <div>
+      <img class="rodape__logo" src="img/logo.svg" alt="Soul Produtos Naturais" width="450" height="309">
+      <p class="rodape__frase">
+        Suplementos e produtos naturais selecionados para todos os momentos
+        da sua rotina, em Presidente Prudente.
+      </p>
+    </div>
+
+    <div>
+      <p class="rodape__titulo">Navegar</p>
+      <ul class="rodape__lista">
+        <li><a class="rodape__link" href="/">Início</a></li>
+        <li><a class="rodape__link" href="bold.html">Bold</a></li>
+        <li><a class="rodape__link" href="drpeanut.html">Dr. Peanut</a></li>
+        <li><a class="rodape__link" href="maxtitanium.html">Max Titanium</a></li>
+        <li><a class="rodape__link" href="/#naturais">Naturais</a></li>
+        <li><a class="rodape__link" href="/#sobre">Sobre nós</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <p class="rodape__titulo">A loja</p>
+      <p class="rodape__texto">
+        R. José Bongiovani, 291<br>
+        Vila Liberdade<br>
+        Presidente Prudente, SP<br>
+        CEP 19050-680
+      </p>
+
+      <dl class="horarios rodape__texto">
+        <div><dt>Segunda a sexta</dt><dd>09:00 às 18:30</dd></div>
+        <div><dt>Sábado</dt><dd>09:00 às 13:00</dd></div>
+        <div><dt>Domingo</dt><dd class="is-fechado">Fechado</dd></div>
+      </dl>
+    </div>
+
+    <div>
+      <p class="rodape__titulo">Fale com a gente</p>
+      <ul class="rodape__lista">
+        <li>
+          <a class="rodape__link" href="https://api.whatsapp.com/send?phone=5518998215912&amp;text=Oi%20Soul%20Produtos%20Naturais" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.8 20.2 5 16.4a7.7 7.7 0 1 1 2.9 2.8Z"/><path d="M9.2 9.1c.4 2.4 2.4 4.4 4.8 4.9l1-1.3 2 .9-.3 1.6c-2.9.6-6.9-3-7.6-6.2l1.5-.5Z" fill="currentColor" stroke="none"/></svg>
+            (18) 99821-5912
+          </a>
+        </li>
+        <li>
+          <a class="rodape__link" href="https://www.instagram.com/soulprodutosnaturaispp/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.2" cy="6.8" r="1.05" fill="currentColor" stroke="none"/></svg>
+            @soulprodutosnaturaispp
+          </a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="rodape__base">
+    <p>© <span data-ano>2026</span> Soul Produtos Naturais. Todos os direitos reservados.</p>
+    <p class="rodape__assinatura">Site por <a href="https://distopy.vercel.app/" target="_blank" rel="noopener">Distopy</a></p>
+  </div>
+</footer>
+
+
+<script src="js/catalogo.js"></script>
+<script src="js/loja.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/naturais.js" defer></script>
+<script src="js/social.js" defer></script>
+</body>
+</html>

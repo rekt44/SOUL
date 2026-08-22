@@ -1,0 +1,8 @@
+# Arte de trabalho: fontes soltas na raiz, usadas para montar as imagens
+# do site. O que o site carrega esta em img/ e video/.
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp
+/*.svg
+/_*.html
